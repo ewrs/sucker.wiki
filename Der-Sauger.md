@@ -1,4 +1,3 @@
-# Der Sauger
 Immer mehr Angebote von hochwertigen Film- und Fernsehprogrammen im Internet verwenden HLS-Streams. Das ist gut zum Streamen, lässt sich aber nur schwierig herunterladen. Hier kann Der Sauger helfen.
 
 ##  Features
