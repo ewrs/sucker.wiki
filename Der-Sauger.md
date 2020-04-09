@@ -15,7 +15,6 @@ Bei HLS handelt es sich um segmentierte Streams. Die einzelnen Segmente müssen 
 Nach der Installation des AddOns sehen Sie in der Symbolleiste des Browsers das rote Symbol Des Saugers.
 * Klicken Sie auf das rote Symbol und danach auf "Ich möchte die 'suckerApp' jetzt herunterladen und installieren."
 * Es öffnet sich der Download-Dialog von Firefox. Führen Sie den Download durch und starten Sie das Setup. Dabei ist mit beängstigenden Warnungen zu rechnen. Es handelt sich hier um Open-Source-Software ohne Signatur eines vertrauenswürdigen Unternehmens...
-* Wechseln Sie wieder in den Browser. Klicken Sie auf das rote Symbol Des Saugers und danach auf "Ich habe die 'suckerApp' installiert. Jetzt Verbinden!".
-* Das AddOn wird neu geladen. Das Icon ist jetzt schwarz und Der Sauger ist betriebsbereit.
+* Wechseln Sie wieder in den Browser. Das AddOn wird automatisch neu geladen. Das Icon ist jetzt schwarz und Der Sauger ist betriebsbereit.
 
 Von der installierten suckerApp werden Sie ab jetzt nichts mehr bemerken. Alles weitere erledigt Firefox völlig unsichtbar im Hintergrund.
