@@ -15,7 +15,6 @@ A HLS stream is basically a playlist with a huge number of short video segments.
 After the installation of the AddOn you will find the red icon of The Sucker in the toolbar of the browser.
 * Click on the red icon and after that on "Let me download and install the 'suckerApp'!"
 * The usual download window opens up. Do the download and execute the setup. Be prepared to see a lot of scary warnings. This piece of software is open source and not signed by a trustworthy corporation...
-* Go to the browser. Click on the red icon again and then on "I installed the 'suckerApp'. Connect now!".
-* The AddOn starts anew and the icon looks black. The Sucker is ready for action.
+* Go to the browser. The AddOn starts anew automatically and the icon looks black. The Sucker is ready for action.
 
 From here on you will not notice the suckerApp any more. Everything else will be handled by Firefox smoothly and invisibly.
